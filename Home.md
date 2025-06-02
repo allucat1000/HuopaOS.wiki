@@ -26,7 +26,9 @@ Now you should be in the desktop environment. When you launch HuopaOS again, if 
 
 ---
 
-## This is a list of usable terminal commands and their syntax, this list will be updated, when new commands are added.**
+## This is a list of usable terminal commands and their syntax.
+
+**This list will be updated, when new commands are added.**
 
 * rm
 > Delete a directory / file. Usage: rm [options] <path>
